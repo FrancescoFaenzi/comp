@@ -21,7 +21,7 @@
 		"react-otp-input": "^3.1.1"
 	},
 	"devDependencies": {
-		"next": "15.4.0-canary.62",
+		"next": "15.4.7",
 		"@comp/ui": "workspace:*",
 		"@comp/db": "workspace:*",
 		"@types/node": "^22.13.2",
