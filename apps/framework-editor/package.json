@@ -74,7 +74,7 @@
     "react-hook-form": "^7.56.3"
   },
   "devDependencies": {
-    "next": "15.4.0-canary.62",
+    "next": "15.4.9",
     "@types/node": "^22",
     "postcss": "^8.5.3",
     "tailwindcss": "3",
